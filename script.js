@@ -61,11 +61,6 @@ function scrollToSection(sectionId) {
   }
 }
 
-// Scroll to top
-function scrollToTop() {
-  window.scrollTo({ top: 0, behavior: 'smooth' });
-}
-
 // Form submission
 document.addEventListener('DOMContentLoaded', function() {
   var form = document.getElementById('contact-form');
